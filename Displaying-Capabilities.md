@@ -38,7 +38,7 @@ Fields:
 ### Simplified Format
 
 Initially, CHERI projects used a verbose format which displayed all possible fields of capabilities as separate hex values.  However, this format had a couple of disadvantages.  First, it was quite broad (over 80 characters for a single pointer).  Secondly, it still required manual decoding of fields such as permission bits and object types.  The simplified format aims to provide a more concise format which provides details that are generally applicable to most developers using CHERI C such as basic permissions.  It does omit some details such as more obscure permissions and most object types.
-In addition, for null-derived capabilities (capabilities where the upper attribute word is all zeroes), only the address is displayed (the Basic Format).
+In addition, for null-derived capabilities (capabilities where the tag and upper attribute word are all zero), only the address is displayed (the Basic Format).
 
 An example use of this format is the printf(3) `%#p` format when used in pure-capability CHERI C.
 
