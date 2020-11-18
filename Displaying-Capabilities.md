@@ -56,6 +56,9 @@ Format:
   * `R`: LOAD_CAP permission
   * `W`: STORE_CAP permission
   * `E`: EXECUTIVE permission (Morello only)
+    * We should likely have an equivalent for ACCESS_SYSTEM_REGISTERS on CHERI-MIPS/CHERI-RISC-V.
+    * This may make more sense as `X`: just as LOAD_CAP gates access to specific types of loads, EXECUTIVE gates access to specific types of instructions.
+    * `X` would also have the advantage of remaining an architecture-independent concept like the other permissions we print.
 * `base`: Lower bound of capability displayed as a hexadecimal value with a `0x` prefix.
 * `top`: Upper bound of capability plus 1 displayed as a hexadecimal value with a `0x` prefix.
 * `attr`: Zero or more of the following comma-separated attributes.  If none of the attributes are present, this field is omitted (along with the enclosing parentheses/brackets).
