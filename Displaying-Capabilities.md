@@ -58,7 +58,7 @@ Format:
   * `E`: EXECUTIVE permission (Morello only)
 * `base`: Lower bound of capability displayed as a hexadecimal value with a `0x` prefix.
 * `top`: Upper bound of capability plus 1 displayed as a hexadecimal value with a `0x` prefix.
-* `attr: Zeror or more of the following comma-separated attributes.  If none of the attributes are present, this field is omitted (along with the enclosing parentheses/brackets).
+* `attr`: Zero or more of the following comma-separated attributes.  If none of the attributes are present, this field is omitted (along with the enclosing parentheses/brackets).
   * `invalid`: Capability's tag is clear.
   * `sentry`: Capability is a sealed entry.
   * `sealed`: Capability is sealed with a type other than the sealed entry object type.
