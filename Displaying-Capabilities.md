@@ -22,7 +22,7 @@ Fields:
 
 ### Basic Format
 
-AnotherThe simplest format for displaying a capability is to display the _address_ of a capability as a hexadecimal value.  This should generally match the existing format used with integer pointers.
+Another simple format for displaying a capability is to display the _address_ of a capability as a hexadecimal value.  This should generally match the existing format used with integer pointers.
 
 An example use of this format is the printf(3) `%p` format when used in pure-capability CHERI C.
 
