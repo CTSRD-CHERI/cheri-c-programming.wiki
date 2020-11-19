@@ -100,3 +100,7 @@ If a field width is provided for the `p` specifier, that field width should be a
 
 ## Samples
 
+## Open Questions
+
+1. `E` vs `X` permission (see above)
+2. Should absent permissions be denoted by a `-` similar to `ls -l` output?  When used with precision, this would provide a fixed-width format which is nice for dumping tables of registers.
