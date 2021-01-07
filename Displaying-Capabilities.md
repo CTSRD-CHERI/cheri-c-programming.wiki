@@ -56,9 +56,7 @@ Format:
   * `R`: LOAD_CAP permission
   * `W`: STORE_CAP permission
   * `E`: EXECUTIVE permission (Morello only)
-    * We should likely have an equivalent for ACCESS_SYSTEM_REGISTERS on CHERI-MIPS/CHERI-RISC-V.
-    * This may make more sense as `X`: just as LOAD_CAP gates access to specific types of loads, EXECUTIVE gates access to specific types of instructions.
-    * `X` would also have the advantage of remaining an architecture-independent concept like the other permissions we print.
+    * Could be `X` instead so we have `rwxRWX`, though we may want `X` for ASR instead
 * `base`: Lower bound of capability displayed as a hexadecimal value with a `0x` prefix.
 * `top`: Upper bound of capability plus 1 displayed as a hexadecimal value with a `0x` prefix.
 * `attr`: Zero or more of the following comma-separated attributes.  If none of the attributes are present, this field is omitted (along with the enclosing parentheses/brackets).
@@ -104,3 +102,5 @@ If a field width is provided for the `p` specifier, that field width should be a
 
 1. `E` vs `X` permission (see above)
 2. Should absent permissions be denoted by a `-` similar to `ls -l` output?  When used with precision, this would provide a fixed-width format which is nice for dumping tables of registers.
+3. Other permissions? ASR could be useful and is likely to stick around. S and U are useful but in an otype-less world with just sentries those would no longer be needed.
+  - ASR may make sense as `X`: just as LOAD_CAP gates access to specific types of loads, ASR gates access to specific types of instructions.
