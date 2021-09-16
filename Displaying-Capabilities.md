@@ -104,3 +104,4 @@ If a field width is provided for the `p` specifier, that field width should be a
 2. Should absent permissions be denoted by a `-` similar to `ls -l` output?  When used with precision, this would provide a fixed-width format which is nice for dumping tables of registers.
 3. Other permissions? ASR could be useful and is likely to stick around. S and U are useful but in an otype-less world with just sentries those would no longer be needed.
   - ASR may make sense as `X`: just as LOAD_CAP gates access to specific types of loads, ASR gates access to specific types of instructions.
+  - We may also want to show flags (e.g. cap mode for risc-v)
