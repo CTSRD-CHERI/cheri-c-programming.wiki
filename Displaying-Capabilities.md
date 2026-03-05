@@ -53,8 +53,10 @@ Format:
   * `r`: LOAD permission
   * `w`: STORE permission
   * `x`: EXECUTE permission
-  * `R`: LOAD_CAP permission
-  * `W`: STORE_CAP permission
+  * `R`: LOAD_CAP permission, when the architecture supports separate LOAD/STORE CAP permission bits.
+  * `W`: STORE_CAP permission, when the architecture supports separate LOAD/STORE CAP permission bits.
+  * `C`: CAP permission, when the architecture does not support separate LOAD/STORE CAP permission bits. This permits capability reads if the LOAD permission is present, capability writes if the STORE permission is present.
+  * `M`: MUTABLE_LOAD permission
   * `E`: EXECUTIVE permission (Morello only)
     * Could be `X` instead so we have `rwxRWX`, though we may want `X` for ASR instead
 * `base`: Lower bound of capability displayed as a hexadecimal value with a `0x` prefix.
